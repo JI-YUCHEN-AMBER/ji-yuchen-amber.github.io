@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The Victim's Threefold Vow | Yuchen Ji</title>
+<meta name="description" content="Portfolio of Yuchen Ji: interactive textual narratives, deduction games and tabletop design.">
+<style>
+:root{--ink:#2a2430;--soft:#6d6575;--accent:#b8436e;--tint:#fbeff4;--line:#eadde4;--bg:#fffafc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;background:rgba(255,250,252,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+.nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;height:54px;font-size:15px}
+.nav b{font-family:Georgia,"Times New Roman",serif;font-size:18px}
+.nav nav{display:flex;gap:16px;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--soft)}
+.hero{padding:70px 0 40px}
+.bar{height:8px;width:56px;background:var(--accent);border-radius:4px;margin-bottom:22px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,8vw,60px);line-height:1.05;margin:0 0 12px}
+.sub{color:var(--soft);font-size:20px;margin:0 0 22px}
+.lead{font-size:19px;max-width:640px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;border:1.5px solid var(--accent);text-decoration:none;font-size:15px}
+.btn.fill{background:var(--accent);color:#fff}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;line-height:1.15;margin:0 0 6px}
+h2 small{font-size:18px;color:var(--soft);font-weight:400}
+.meta{color:var(--soft);font-size:15px;margin-bottom:16px}
+h3{font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin:26px 0 6px}
+p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}
+.note{background:var(--tint);border-left:5px solid var(--accent);padding:10px 14px;font-size:15px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.ph{border:1.5px dashed #d9a3b8;background:#fff8fb;color:var(--accent);display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;border-radius:12px;font-size:14px;min-height:170px}
+.ph.wide{grid-column:1/-1;min-height:120px}
+figure{margin:0}figure img{width:100%;border-radius:12px;display:block}figcaption{color:var(--soft);font-size:13.5px;margin-top:5px}
+.add{background:#fff2c9;color:#7a5a00;padding:1px 6px;border-radius:5px;font-size:14px}
+.toc{display:grid;gap:10px;margin-top:6px}
+.toc a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:#fff}
+.toc a span{display:block;color:var(--soft);font-size:14px}
+footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line)}.pr .zh{font-family:"Songti SC","Noto Serif CJK SC",serif}.pr .en{color:var(--soft);font-size:15px}.ann{font-size:15px}.dg{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.dgt{font-size:13px;color:var(--soft);margin-bottom:6px}.dgr{display:flex;gap:10px;padding:5px 0;border-top:1px solid var(--line);font-size:14px}.dgr span{min-width:62px;font-weight:600;color:var(--accent)}.dgr.off span{color:#aaa;text-decoration:line-through}.dgr i{font-style:normal;color:var(--soft)}@media(max-width:620px){.pr{grid-template-columns:1fr}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}body{font-size:16.5px}}
+.dgr span{min-width:78px}
+.nav .wrap{height:auto;min-height:54px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.nav nav a.on{color:var(--accent);font-weight:600}
+.nav b a{color:inherit;text-decoration:none}
+.subpage{padding-top:34px}.subpage section{border-top:none;padding-top:10px}
+.back{display:inline-block;margin:26px 0 0;font-size:14px;color:var(--soft);text-decoration:none}
+@media(max-width:620px){.nav nav{display:flex;gap:12px;font-size:14px}}
+</style></head><body>
+<header class="nav"><div class="wrap"><b><a href="index.html">Yuchen Ji</a></b><nav><a href="vow.html" class="on">The Victim's Threefold Vow</a><a href="godbaby.html">God Baby</a><a href="boardgame.html">Board game</a><a href="writing.html">Creative writing</a><a href="contact.html">Contact</a></nav></div></header>
+<main class="wrap subpage">
+<section>
+  <h2>The Victim's Threefold Vow <small>《受害者的三重祈愿》</small></h2>
+  <div class="meta">Text-based deduction game · Twine · Chinese-language · 2026 · playable demo, started May 2026</div>
+  <div class="note"><b>Contains spoilers.</b> Written for readers who do not read Chinese, so the design can be understood without playing.</div>
+  <h3>What it is</h3>
+  <p>A psychological mystery. The protagonist is a 16-year-old child star tormented by obsessive stalker fans (<i>sasaeng</i>) and by the exposure of personal information. The game looks at the extreme forms of love behind such obsession. Its endings branch into different kinds of redemption: through a friend, through the protagonist's mother, and through a fourth, rescuing personality that splits off from the protagonist: a psychologist.</p>
+  <h3>The narrative trick</h3>
+  <ul>
+    <li>The text avoids visual verbs such as “see”, so players assume the protagonist can see.</li>
+    <li>In one ending they learn the protagonist is blind: all earlier information came through sound and touch.</li>
+  </ul>
+  <h3>My role</h3>
+  <ul>
+    <li>Concept, narrative design, puzzles, game balancing and all written content.</li>
+    <li>The UI and some features (such as dragging and combining clues) were implemented by AI from my design briefs.</li>
+  </ul>
+  <h3>Design challenge</h3>
+  <p>I had to anticipate players' possible misinterpretations and block them through revised wording and clues, without letting the text grow too long.</p>
+  <h3>What I learned</h3>
+  <p>Player feedback showed that too many gameplay systems made the experience confusing, while bugs and long playtime disrupted the pacing of a text-based game. This led directly to the minimalist approach of my second game.</p>
+  <h3>Key passage</h3>
+  <p style="font-size:14px;color:var(--soft)">From the opening scene. Chinese original on the left, my English translation on the right.</p>
+  <div class="pr"><div class="zh">电梯厅的声控灯应该是坏了，你懒得在意，在黑暗中摸索着门牌。</div><div class="en">The lobby's sound-activated light must be broken. You can't be bothered, and grope for the door plates in the dark.</div></div><div class="pr"><div class="zh">你慢慢移动到电梯左手边的空间，按照门牌差不多的高度伸手寻找，漆黑的电梯厅里你仔仔细细的摸遍了同样高度的墙壁，却只摸到了一个403的牌子，与门牌旁的一扇防盗门。</div><div class="en">You inch along to the left of the elevator and reach out at about plate height. In the pitch-black lobby you carefully feel the whole wall at that height, but find only a plate that says 403 and a security door beside it.</div></div><div class="pr"><div class="zh">401的门上有过年时贴的春联，402的门牌似乎是拼豆质感的，403的门和门牌好像就是最原始的状态。你决定——</div><div class="en">The door of 401 has New Year couplets stuck on it; the plate of 402 seems to be made of fuse beads; the door and plate of 403 seem to be in their original, bare state. You decide to…</div></div>
+  <ul class="ann"><li><b>No sight verb anywhere.</b> The protagonist gropes, reaches out and feels along the wall, and even finds a house number by touch.</li><li><b>A cover story hides the gap.</b> The broken light makes the missing sight read as darkness, not as a clue, so readers do not question it.</li><li><b>The three doors are told apart only by texture</b> (paper couplets, bead-like plate, bare surface), which sets up the later reveal that the protagonist is blind.</li><li><b>Pacing.</b> Each paragraph appears on click, so the reader assembles the scene one line at a time.</li></ul>
+  <div class="grid"><div class="dg"><div class="dgt">Where the information in this opening comes from</div>
+<div class="dgr off"><span>Sight</span><i>never named</i></div>
+<div class="dgr"><span>Touch</span><i>grope for plates · feel along the wall · find a 403 plate</i></div>
+<div class="dgr"><span>Texture</span><i>couplets · bead-like plate · bare door</i></div>
+<div class="dgr"><span>Sound</span><i>the elevator announcement</i></div></div><figure><img src="images/vow-screenshot.jpg" alt="The Victim's Threefold Vow, opening scene"><figcaption>Opening scene in the demo: text appears line by line; the left panel shows state values and a character panel.</figcaption></figure></div>
+  <h3>Play</h3>
+  <p>Playable demo (original Chinese version):<br><a href="https://ji-yuchen-amber.itch.io/the-victims-threefold-vow-chinese-language-demo">https://ji-yuchen-amber.itch.io/the-victims-threefold-vow-chinese-language-demo</a></p>
+  <p style="font-size:0.9em;color:var(--soft)">The game is in Chinese only. The annotated excerpts on this page explain the design in English, so the project can be understood without playing.</p>
+  <h3>Gameplay excerpt</h3>
+  <video controls preload="metadata" playsinline poster="images/vow-video-poster.jpg" style="width:100%;border-radius:12px;background:#000"><source src="video/vow_gameplay.mp4" type="video/mp4"></video>
+  <p style="font-size:13.5px;color:var(--soft);margin-top:6px">The opening of the demo (about 3.5 minutes), recorded as played. The game itself is in Chinese; the English captions are added by me.</p>
+  <p>Some parts of the layout still have gaps that I haven't quite figured out how to fix yet. That's one of the reasons I want to study Production. I came up with the concept, developed the story and wrote all the text myself. The technical implementation is something I still want to learn more about.</p>
+  <h3>Design documents</h3>
+  <p>Besides the writing, I planned the game's systems in a mind map and a spreadsheet: the branching structure, the variables that track each choice, and the conditions that decide the endings. These are my working documents, shown in their original Chinese.</p>
+  <figure><a href="images/vow-mindmap-1.jpg"><img src="images/vow-mindmap-1.jpg" alt="Prologue branching map"></a><figcaption>Prologue branching map. Three doors lead to three characters, and each choice changes affection and personality weights. Click to enlarge.</figcaption></figure>
+  <figure style="margin-top:14px"><img src="images/vow-vars.png" alt="Variable sheet"><figcaption>Variable sheet (first 13 variables): type, range and what each one decides.</figcaption></figure>
+  <figure style="margin-top:14px"><img src="images/vow-end.png" alt="Ending table"><figcaption>Ending table (first 12 of 36 final-chapter endings), decided by awareness, trust and affection thresholds.</figcaption></figure>
+  <figure style="margin-top:14px"><img src="images/vow-iss.png" alt="Open issues"><figcaption>My own list of remaining balance problems, with suggested fixes.</figcaption></figure>
+</section>
+<a class="back" href="index.html">&larr; All projects</a>
+</main>
+<footer><div class="wrap">&copy; Yuchen Ji</div></footer>
+</body></html>

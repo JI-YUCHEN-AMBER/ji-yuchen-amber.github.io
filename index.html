@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Amber Ji — Interactive Narrative & Game Design Portfolio</title>
-<meta name="description" content="Portfolio of Amber Ji: interactive textual narratives, deduction games and tabletop design.">
+<title>Interactive Narrative & Game Design Portfolio | Yuchen Ji</title>
+<meta name="description" content="Portfolio of Yuchen Ji: interactive textual narratives, deduction games and tabletop design.">
 <style>
 :root{--ink:#2a2430;--soft:#6d6575;--accent:#b8436e;--tint:#fbeff4;--line:#eadde4;--bg:#fffafc}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -37,138 +37,35 @@ figure{margin:0}figure img{width:100%;border-radius:12px;display:block}figcaptio
 .toc a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:#fff}
 .toc a span{display:block;color:var(--soft);font-size:14px}
 footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
-@media(max-width:620px){.grid{grid-template-columns:1fr}.nav nav{display:none}body{font-size:16.5px}}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line)}.pr .zh{font-family:"Songti SC","Noto Serif CJK SC",serif}.pr .en{color:var(--soft);font-size:15px}.ann{font-size:15px}.dg{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.dgt{font-size:13px;color:var(--soft);margin-bottom:6px}.dgr{display:flex;gap:10px;padding:5px 0;border-top:1px solid var(--line);font-size:14px}.dgr span{min-width:62px;font-weight:600;color:var(--accent)}.dgr.off span{color:#aaa;text-decoration:line-through}.dgr i{font-style:normal;color:var(--soft)}@media(max-width:620px){.pr{grid-template-columns:1fr}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}body{font-size:16.5px}}
+.dgr span{min-width:78px}
+.nav .wrap{height:auto;min-height:54px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.nav nav a.on{color:var(--accent);font-weight:600}
+.nav b a{color:inherit;text-decoration:none}
+.subpage{padding-top:34px}.subpage section{border-top:none;padding-top:10px}
+.back{display:inline-block;margin:26px 0 0;font-size:14px;color:var(--soft);text-decoration:none}
+@media(max-width:620px){.nav nav{display:flex;gap:12px;font-size:14px}}
 </style></head><body>
-<header class="nav"><div class="wrap"><b>Amber Ji</b><nav><a href="#vow">The Victim's Threefold Vow</a><a href="#godbaby">God Baby</a><a href="#boardgame">Board game</a><a href="#fiction">Web fiction</a><a href="#contact">Contact</a></nav></div></header>
-
+<header class="nav"><div class="wrap"><b><a href="index.html">Yuchen Ji</a></b><nav><a href="vow.html">The Victim's Threefold Vow</a><a href="godbaby.html">God Baby</a><a href="boardgame.html">Board game</a><a href="writing.html">Creative writing</a><a href="contact.html">Contact</a></nav></div></header>
 <main class="wrap">
 <div class="hero">
-  <div class="bar"></div>
-  <h1>Amber Ji</h1>
+  <h1>Yuchen Ji</h1>
   <p class="sub">Interactive narrative &amp; game design portfolio</p>
-  <p class="lead">I design interactive textual narratives in which players uncover hidden meanings through their own reasoning. This portfolio accompanies my application to <b>UCL MA Digital Media: Production</b>.</p>
-  <div class="btns"><a class="btn fill" href="#vow">See the work</a><a class="btn" href="Amber_Ji_Portfolio.pdf">Download PDF</a></div>
-  <h3 style="margin-top:34px">Projects</h3>
+  <p class="lead">I design interactive textual narratives in which players uncover hidden meanings through their own reasoning. This portfolio presents selected work in interactive narrative, game design and creative writing.</p>
+  <div class="btns"><a class="btn fill" href="#projects">See the work</a><a class="btn" href="Yuchen_Ji_Portfolio.pdf">Download PDF</a></div>
+  <h3 id="projects" style="margin-top:34px">Projects</h3>
   <div class="toc">
-    <a href="#vow">The Victim's Threefold Vow<span>Text-based deduction game · Twine</span></a>
-    <a href="#godbaby">God Baby<span>Text-based deduction game · Twine</span></a>
-    <a href="#boardgame">Monopoly-inspired K-pop board game<span>Designed, produced and sold · 2023</span></a>
-    <a href="#fiction">Web fiction<span>Contracted author, Jinjiang Literature City</span></a>
+    <a href="vow.html">The Victim's Threefold Vow<span>Text-based deduction game · Twine</span></a>
+    <a href="godbaby.html">God Baby<span>Text-based deduction game · Twine</span></a>
+    <a href="boardgame.html">Monopoly-inspired K-pop board game<span>Designed, produced and sold · 2023</span></a>
+    <a href="writing.html">Creative writing<span>Serial fiction on Douban and AO3</span></a>
   </div>
   <h3>A note on the Chinese-language games</h3>
   <p>Both games are written in Chinese, and their central tricks depend on wording that does not translate directly. Each project page therefore explains the design in English, with annotated excerpts, so it can be understood without playing.</p>
 </div>
 
-<section id="vow">
-  <h2>The Victim's Threefold Vow <small>《三重祈愿》</small></h2>
-  <div class="meta">Text-based deduction game · Twine · Chinese-language · <span class="add">ADD: year</span></div>
-  <div class="note"><b>Contains spoilers.</b> Written for readers who do not read Chinese, so the design can be understood without playing.</div>
-  <h3>What it is</h3>
-  <p>A psychological mystery. The protagonist is a 16-year-old child star tormented by obsessive stalker fans (<i>sasaeng</i>) and by the exposure of personal information. The game looks at the extreme forms of love behind such obsession. Its endings branch into different kinds of redemption: through a friend, through the protagonist's mother, and through a fourth, rescuing personality that splits off from the protagonist: a psychologist.</p>
-  <h3>The narrative trick</h3>
-  <ul>
-    <li>The text avoids visual verbs such as “see”, so players assume the protagonist can see.</li>
-    <li>In one ending they learn the protagonist is blind: all earlier information came through sound and touch.</li>
-  </ul>
-  <h3>My role</h3>
-  <ul>
-    <li>Concept, narrative design, puzzles, game balancing and all written content.</li>
-    <li>The UI and some features (such as dragging and combining clues) were implemented by AI from my design briefs.</li>
-  </ul>
-  <h3>Design challenge</h3>
-  <p>I had to anticipate players' possible misinterpretations and block them through revised wording and clues, without letting the text grow too long.</p>
-  <h3>What I learned</h3>
-  <p>Player feedback showed that too many gameplay systems made the experience confusing, while bugs and long playtime disrupted the pacing of a text-based game. This led directly to the minimalist approach of my second game.</p>
-  <h3>Key passage</h3>
-  <div class="ph wide">ADD: original Chinese passage + English translation + annotation showing where the trick works</div>
-  <div class="grid"><div class="ph">ADD: information-reveal diagram</div><div class="ph">ADD: screenshot</div></div>
-  <h3>Play</h3>
-  <p><span class="add">ADD: itch.io link (original Chinese version, unlisted)</span></p>
-</section>
 
-<section id="godbaby">
-  <h2>God Baby <small>《上帝宝宝》</small></h2>
-  <div class="meta">Text-based deduction game · Twine · Chinese-language · <span class="add">ADD: year / status</span></div>
-  <div class="note"><b>Contains spoilers.</b></div>
-  <h3>What it is</h3>
-  <p>A <i>Rashomon</i>-style puzzle about parallel timelines and a rift in time. Everyone tells a different version of events and the truth is lost. An infertile man must decide what to do about an unexpected child, and the player makes choices of their own. The truth is finally pieced together by the child, who belongs to no one's viewpoint and has been forgotten by everyone.</p>
-  <h3>The narrative trick</h3>
-  <p>The player is gradually revealed to be the miscarried fetus. <span class="add">ADD: how wording and information order build the misreading</span></p>
-  <h3>My role</h3>
-  <ul>
-    <li>Concept, narrative design, puzzles, game balancing and all written content.</li>
-    <li>The UI and some features were implemented by AI from my design briefs.</li>
-  </ul>
-  <h3>Design response to the first game</h3>
-  <ul>
-    <li>A minimalist approach, with mechanics closer to <i>Type Help</i>, the game that inspired me.</li>
-    <li>Simpler gameplay did not make design easier. It placed greater demands on my narrative craft and logical thinking.</li>
-  </ul>
-  <h3>Key passage</h3>
-  <div class="ph wide">ADD: original Chinese passage + English translation + annotation</div>
-  <div class="grid"><div class="ph">ADD: information-reveal diagram</div><div class="ph">ADD: screenshot</div></div>
-  <h3>Play</h3>
-  <p><span class="add">ADD: itch.io link</span></p>
-</section>
-
-<section id="boardgame">
-  <h2>Monopoly-inspired K-pop board game</h2>
-  <div class="meta">Tabletop game · 2023 · designed and produced while in high school</div>
-  <div class="note">An unofficial fan-made game, not affiliated with or endorsed by YG Entertainment or any artist named.</div>
-  <h3>What it is</h3>
-  <p>A Monopoly-inspired board game with modified mechanics and original content, themed around a K-pop entertainment company: its jokes, artists and songs.</p>
-  <h3>What I added to the Monopoly framework</h3>
-  <ul>
-    <li><b>Character skills.</b> Each player draws a character with a once-per-game ability, so everyone starts with different powers.</li>
-    <li><b>Two ways to win.</b> Build the top-tier building (two toilets upgrade to a workshop, two workshops to the company tower), or reach 50,000 in cash.</li>
-    <li><b>Counterfeit banknotes.</b> The bank may hand out fakes. Spend one without spotting it and get reported, and you are fined; the reporter is rewarded.</li>
-    <li><b>Character-specific squares.</b> The same square affects characters differently; a dice roll decides military service.</li>
-    <li><b>Dice-driven build costs.</b> On the Seoul squares an odd roll raises the building price and an even roll discounts it.</li>
-    <li><b>Redesigned Chance and Fate cards, themed map and banknotes</b>, with each denomination colour-coded to a different act.</li>
-  </ul>
-  <h3>Playtesting</h3>
-  <p>In the playtest the game was so balanced that nobody went bankrupt and it could not end. I then adjusted the property values and the values on the Chance and Fate cards.</p>
-  <h3>Production and launch</h3>
-  <ul>
-    <li>I designed the promotional images and videos and ran the promotion.</li>
-    <li>I coordinated the factory and the fulfilment team while living abroad. Others handled only sampling, bulk production and shipping.</li>
-    <li><b>Sold 512 copies</b> through a deposit-and-balance pre-order on a WeChat group-buy mini-program, which let me confirm demand before committing to the full production run.</li>
-  </ul>
-  <h3>Design</h3>
-  <figure><img src="images/board.jpg" alt="The themed board"><figcaption>The themed board</figcaption></figure>
-  <div class="grid">
-    <figure><img src="images/mock-busan.jpg" alt="Property cards"><figcaption>Property cards</figcaption></figure>
-    <figure><img src="images/mock-skill.jpg" alt="Character skill cards"><figcaption>Character skill cards</figcaption></figure>
-    <figure><img src="images/mock-chance-fate.jpg" alt="Chance and Fate card backs"><figcaption>Chance and Fate card backs</figcaption></figure>
-    <figure><img src="images/photo-boxart.jpg" alt="Box design render"><figcaption>Box design</figcaption></figure>
-  </div>
-  <figure style="margin-top:14px"><img src="images/currency.jpg" alt="Banknote fronts"><figcaption>Banknote fronts, colour-coded by denomination</figcaption></figure>
-  <h3>The finished game</h3>
-  <div class="grid">
-    <figure><img src="images/photo-set.jpg" alt="The complete set laid out" loading="lazy"><figcaption>The complete set</figcaption></figure>
-    <figure><img src="images/photo-box.jpg" alt="Inside the box" loading="lazy"><figcaption>Inside the box: rulebook, cards, standees and buildings</figcaption></figure>
-    <figure><img src="images/photo-cards-cloth.jpg" alt="Cloth map with cards" loading="lazy"><figcaption>Cloth map, property cards and Chance and Fate cards</figcaption></figure>
-    <figure><img src="images/photo-cards-tokens.jpg" alt="Cards and acrylic tokens" loading="lazy"><figcaption>Chance and Fate cards with the acrylic tokens</figcaption></figure>
-  </div>
-  <p style="font-size:13.5px;color:var(--soft);margin-top:8px">Photos are of the finished game, taken by me and by buyers who kindly agreed to let me share theirs.</p>
-  <h3>Unboxing video</h3>
-  <video controls preload="metadata" playsinline poster="images/video-poster.jpg" style="width:100%;border-radius:12px;background:#000"><source src="video/board_game_overview.mp4" type="video/mp4">Your browser does not support the video tag.</video>
-  <p style="font-size:13.5px;color:var(--soft);margin-top:6px">A mock unboxing of the pre-production sample, filmed to introduce the contents to buyers. The original Chinese subtitles are kept; English subtitles are mine.</p>
-</section>
-
-<section id="fiction">
-  <h2>Web fiction</h2>
-  <div class="meta">Contracted author · Jinjiang Literature City</div>
-  <p>Writing for a web fiction platform means negotiating reader expectations as a creator, which is the question behind my interest in how audiences shape interactive and serialised narratives.</p>
-  <h3>Selected works</h3>
-  <p><span class="add">ADD: one or two representative titles, links, and one line on reader data</span></p>
-</section>
-
-<section id="contact">
-  <h2>Contact</h2>
-  <p>yji005@gold.ac.uk <span style="color:var(--soft)">(until July 2027)</span><br>x34z0938@gmail.com</p>
-  <div class="btns"><a class="btn" href="Amber_Ji_Portfolio.pdf">Download PDF portfolio</a></div>
-</section>
 </main>
-<footer><div class="wrap">© Amber Ji</div></footer>
+<footer><div class="wrap">&copy; Yuchen Ji</div></footer>
 </body></html>

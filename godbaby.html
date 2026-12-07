@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>God Baby | Yuchen Ji</title>
+<meta name="description" content="Portfolio of Yuchen Ji: interactive textual narratives, deduction games and tabletop design.">
+<style>
+:root{--ink:#2a2430;--soft:#6d6575;--accent:#b8436e;--tint:#fbeff4;--line:#eadde4;--bg:#fffafc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.nav{position:sticky;top:0;background:rgba(255,250,252,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:5}
+.nav .wrap{display:flex;gap:18px;align-items:center;justify-content:space-between;height:54px;font-size:15px}
+.nav b{font-family:Georgia,"Times New Roman",serif;font-size:18px}
+.nav nav{display:flex;gap:16px;flex-wrap:wrap}.nav nav a{text-decoration:none;color:var(--soft)}
+.hero{padding:70px 0 40px}
+.bar{height:8px;width:56px;background:var(--accent);border-radius:4px;margin-bottom:22px}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,8vw,60px);line-height:1.05;margin:0 0 12px}
+.sub{color:var(--soft);font-size:20px;margin:0 0 22px}
+.lead{font-size:19px;max-width:640px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;border:1.5px solid var(--accent);text-decoration:none;font-size:15px}
+.btn.fill{background:var(--accent);color:#fff}
+section{padding:46px 0;border-top:1px solid var(--line)}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:30px;line-height:1.15;margin:0 0 6px}
+h2 small{font-size:18px;color:var(--soft);font-weight:400}
+.meta{color:var(--soft);font-size:15px;margin-bottom:16px}
+h3{font-size:12.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--accent);margin:26px 0 6px}
+p{margin:0 0 12px}ul{margin:0 0 12px;padding-left:22px}li{margin-bottom:6px}
+.note{background:var(--tint);border-left:5px solid var(--accent);padding:10px 14px;font-size:15px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:10px}
+.ph{border:1.5px dashed #d9a3b8;background:#fff8fb;color:var(--accent);display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;border-radius:12px;font-size:14px;min-height:170px}
+.ph.wide{grid-column:1/-1;min-height:120px}
+figure{margin:0}figure img{width:100%;border-radius:12px;display:block}figcaption{color:var(--soft);font-size:13.5px;margin-top:5px}
+.add{background:#fff2c9;color:#7a5a00;padding:1px 6px;border-radius:5px;font-size:14px}
+.toc{display:grid;gap:10px;margin-top:6px}
+.toc a{display:block;padding:14px 16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--ink);background:#fff}
+.toc a span{display:block;color:var(--soft);font-size:14px}
+footer{padding:36px 0 60px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+.pr{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 0;border-top:1px solid var(--line)}.pr .zh{font-family:"Songti SC","Noto Serif CJK SC",serif}.pr .en{color:var(--soft);font-size:15px}.ann{font-size:15px}.dg{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}.dgt{font-size:13px;color:var(--soft);margin-bottom:6px}.dgr{display:flex;gap:10px;padding:5px 0;border-top:1px solid var(--line);font-size:14px}.dgr span{min-width:62px;font-weight:600;color:var(--accent)}.dgr.off span{color:#aaa;text-decoration:line-through}.dgr i{font-style:normal;color:var(--soft)}@media(max-width:620px){.pr{grid-template-columns:1fr}}
+@media(max-width:620px){.grid{grid-template-columns:1fr}body{font-size:16.5px}}
+.dgr span{min-width:78px}
+.nav .wrap{height:auto;min-height:54px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.nav nav a.on{color:var(--accent);font-weight:600}
+.nav b a{color:inherit;text-decoration:none}
+.subpage{padding-top:34px}.subpage section{border-top:none;padding-top:10px}
+.back{display:inline-block;margin:26px 0 0;font-size:14px;color:var(--soft);text-decoration:none}
+@media(max-width:620px){.nav nav{display:flex;gap:12px;font-size:14px}}
+</style></head><body>
+<header class="nav"><div class="wrap"><b><a href="index.html">Yuchen Ji</a></b><nav><a href="vow.html">The Victim's Threefold Vow</a><a href="godbaby.html" class="on">God Baby</a><a href="boardgame.html">Board game</a><a href="writing.html">Creative writing</a><a href="contact.html">Contact</a></nav></div></header>
+<main class="wrap subpage">
+<section>
+  <h2>God Baby <small>《上帝宝宝》</small></h2>
+  <div class="meta">Text-based deduction game · Twine · Chinese-language · 2026 · demo in development, started May 2026</div>
+  <div class="note">Interface inspired by <i>Type Help</i>, the game that made me want to start making games. The story, puzzle structure and wording tricks are my own.</div>
+  <div class="note"><b>Contains spoilers.</b></div>
+  <h3>What it is</h3>
+  <p>A <i>Rashomon</i>-style puzzle about parallel timelines and a rift in time. Everyone tells a different version of events and the truth is lost. An infertile man must decide what to do about an unexpected child, and the player makes choices of their own. The truth is finally pieced together by the child, who belongs to no one's viewpoint and has been forgotten by everyone.</p>
+  <h3>The narrative trick</h3>
+  <p>The player is gradually revealed to be the miscarried fetus.</p>
+  <ul><li>The player starts out as a nameless, bodiless archivist, which makes them think they're simply observing the story.</li><li>All the other files are numbered from 0 to 5, but the player's is numbered 29. This small detail is a clue in itself.</li><li>The supporting characters soften their accounts to ease their own guilt, making the disappearances sound like something quite ordinary.</li><li>The key rule – that the child acts as an anchor to the real world – is introduced early on, so players can work out the ending for themselves rather than having it suddenly revealed to them.</li></ul>
+  <h3>My role</h3>
+  <ul>
+    <li>Concept, narrative design, puzzles, game balancing and all written content.</li>
+    <li>The UI and some features were implemented by AI from my design briefs.</li>
+  </ul>
+  <h3>Design response to the first game</h3>
+  <ul>
+    <li>A minimalist approach, with mechanics closer to <i>Type Help</i>, the game that inspired me.</li>
+    <li>Simpler gameplay did not make design easier. It placed greater demands on my narrative craft and logical thinking.</li>
+  </ul>
+  <h3>Key passage</h3>
+  <p style="font-size:13.5px;color:var(--soft)">From a code memo the player can open early on. Chinese original left, my English translation right.</p>
+  <div class="pr"><div class="zh">备注：代号是项目组内部拟的，跟艺人真实行程没有必然对应。早年那批不在这份里，好像是单独存的。</div><div class="en">Note: the code names were made up inside the project team and do not necessarily match the artists' real schedules. The earlier batch is not in this file; it seems to be kept separately.</div></div><div class="pr"><div class="zh">备注2：朱志鑫拍照总爱比两根手指，说是"要赢"；有次苏新皓学他，比了个粗看像数字六的手势，被粉丝做成表情包传了一阵，配文"新皓也学二哥比数字"。工位编号这种东西，坠入编制的人从来不按规矩来。</div><div class="en">Note 2: Character 1 always holds up two fingers in photos and says it means "to win". Once Character 2 copied him with a gesture that looks, at a glance, like the number six. Fans turned it into a meme and passed it around for a while, captioned "Character 2 also copies Second Brother's numbers". As for staff position numbers, people who are written into the roster never follow the rules.</div></div>
+  <ul class="ann"><li><b>Hidden in a harmless file.</b> The passage sits in a code memo about event names, and reads as fan-meme trivia, not as a clue.</li><li><b>The numbers are made to look arbitrary.</b> The first note says the codes were invented internally, so the reader is invited to stop asking what they mean.</li><li><b>"Looks like the number six"</b> plants the base-six clue: Character 2's code is 06, a number that cannot exist in a base-six world.</li><li><b>"Never follow the rules"</b> marks Character 2 as the exception to the world's rules, which later lets him carry the anchor.</li></ul>
+  <div class="grid"><div class="dg dgs"><div class="dgt">How the player's inference unfolds</div><div class="dgr"><span>Surface</span><i>You are an archivist sorting files</i></div><div class="dgr"><span>Numbers</span><i>Every code uses only digits 0 to 5: a base-six world</i></div><div class="dgr"><span>Exception</span><i>Character 2's code, 06, cannot exist in base six</i></div><div class="dgr"><span>Record</span><i>A registry entry is dated before the abduction</i></div><div class="dgr"><span>Testimony</span><i>Six witnesses contradict; dates and codes pin them down</i></div><div class="dgr"><span>Identity</span><i>Your own code, 29, contains a 9: you are outside the system</i></div></div><figure><img src="images/godbaby-start.jpg" alt="God Baby start screen"><figcaption>Start screen. The player types commands to retrieve archived files: a file code, list, find, note, save, back.</figcaption></figure></div>
+  <h3>Play</h3>
+  <p>Playable demo (Chinese version):<br><a href="https://ji-yuchen-amber.itch.io/baby-god-chinese-language-demo">https://ji-yuchen-amber.itch.io/baby-god-chinese-language-demo</a></p>
+  <p style="font-size:0.9em;color:var(--soft)">The game is in Chinese only. The annotated excerpts on this page explain the design in English, so the project can be understood without playing.</p>
+  <h3>Gameplay excerpt</h3>
+  <video controls preload="metadata" playsinline poster="images/godbaby-video-poster.jpg" style="width:100%;border-radius:12px;background:#000"><source src="video/godbaby_gameplay.mp4" type="video/mp4"></video>
+  <p style="font-size:13.5px;color:var(--soft);margin-top:6px">The opening of the demo (about 3 minutes), recorded as played. The game itself is in Chinese; the English captions are added by me.</p>
+</section>
+<a class="back" href="index.html">&larr; All projects</a>
+</main>
+<footer><div class="wrap">&copy; Yuchen Ji</div></footer>
+</body></html>
