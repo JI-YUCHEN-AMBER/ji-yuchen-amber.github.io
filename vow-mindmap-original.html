@@ -1,0 +1,12 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mind map</title><style>
+body{margin:0;font:16px -apple-system,Helvetica,Arial,sans-serif;background:#fff7fa;color:#27222d}
+.bar{position:sticky;top:0;z-index:5;background:rgba(255,250,252,.95);border-bottom:1px solid #e6d9e0;padding:10px 16px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.bar a{color:#b8436e;text-decoration:none;font-weight:600;margin-right:10px}
+.bar button{border:1.5px solid #b8436e;background:#fff;color:#b8436e;border-radius:10px;padding:5px 14px;font:inherit;cursor:pointer}
+.bar button:hover{background:#b8436e;color:#fff}
+#v{overflow:auto;height:calc(100vh - 56px)}
+#v img{display:block;width:100%;max-width:none}
+</style></head><body><div class="bar"><a href="vow-mindmap.html">← All projects</a><button onclick="z(0.6)">−</button><button onclick="z(1.6)">+</button><button onclick="s(100)">Fit</button><button onclick="s(300)">300%</button><button onclick="s(600)">600%</button></div>
+<div id="v"><img id="im" src="images/vow-mindmap.svg" alt="mind map"></div>
+<script>var im=document.getElementById('im'),w=100;function s(x){w=x;im.style.width=w+'%'}function z(f){s(Math.max(60,Math.min(1600,w*f)))}
+var v=document.getElementById('v'),d=null;v.addEventListener('mousedown',function(e){d=[e.clientX,e.clientY,v.scrollLeft,v.scrollTop];v.style.cursor='grabbing';e.preventDefault()});window.addEventListener('mouseup',function(){d=null;v.style.cursor=''});window.addEventListener('mousemove',function(e){if(d){v.scrollLeft=d[2]-(e.clientX-d[0]);v.scrollTop=d[3]-(e.clientY-d[1])}});</script></body></html>
